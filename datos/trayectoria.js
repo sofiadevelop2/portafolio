@@ -32,7 +32,7 @@ export const habilidades = [
 export const formacion = [
   {
     institucion: "IPESMI · Instituto Privado de Estudios Superiores de Misiones",
-    titulo: "Técnico Superior en Analista de Sistemas",
+    titulo: "Técnico Superior en Análisis de Sistemas",
     texto:
       "Programación en C, Java y C#, bases de datos, análisis y diseño de sistemas, redes, arquitectura de computadoras, sistemas operativos, investigación operativa y práctica profesional.",
   },

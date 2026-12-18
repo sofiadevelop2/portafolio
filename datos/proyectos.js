@@ -199,7 +199,7 @@ export const proyectos = [
     resumen:
       "Sistema real para un centro de estética y trabajo final de la carrera: desde las entrevistas con el negocio hasta una aplicación de escritorio con agenda, caja, ventas, stock y reportes.",
     contexto: "Sistema real para un cliente · Trabajo final de Analista de Sistemas · IPESMI",
-    fecha: "Julio 2026",
+    fecha: "Marzo – agosto 2025",
     rol: "Relevamiento, análisis, diseño y desarrollo",
     stack: ["C#", ".NET 8", "Windows Forms", "SQL Server", "Entity Framework Core", "Dapper", "BCrypt", "UML"],
     portada: {
