@@ -293,21 +293,6 @@ img {
   color: var(--tinta);
 }
 
-.insignia {
-  display: inline-block;
-  margin-left: 10px;
-  padding: 2px 12px;
-  border-radius: 999px;
-  background: var(--salvia);
-  border: 1px solid var(--tinta);
-  font-family: var(--fuente-mono), monospace;
-  font-size: 0.6875rem;
-  font-weight: 400;
-  letter-spacing: 0;
-  vertical-align: middle;
-  color: var(--tinta);
-}
-
 /* Cifras: el número va primero a la vista y el texto debajo,
    aunque en el HTML el término (dt) va antes que el valor (dd). */
 .cifras {
@@ -1388,11 +1373,5 @@ img {
   .caso__vecino--siguiente {
     text-align: left;
     justify-items: start;
-  }
-
-  .insignia {
-    margin-left: 0;
-    margin-top: 8px;
-    display: table;
   }
 }

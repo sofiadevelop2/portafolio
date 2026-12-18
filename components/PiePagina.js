@@ -9,12 +9,7 @@ export default function PiePagina() {
         <p>
           {perfil.nombre} · {anio}
         </p>
-        <p>
-          Hecho con Next.js.{" "}
-          <a className="enlace" href={`${perfil.github}/portafolio`} target="_blank" rel="noopener noreferrer">
-            Ver el código de este sitio
-          </a>
-        </p>
+        <p>Hecho con Next.js.</p>
       </div>
     </footer>
   );

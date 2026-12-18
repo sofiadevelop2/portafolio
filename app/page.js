@@ -30,7 +30,7 @@ function Presentacion() {
           </h1>
           <p className="presentacion__titulo">
             <span className="sello sello--rosa">Analista de Sistemas</span>
-            <span className="sello sello--lila">Desarrolladora Backend</span>
+            <span className="sello sello--lila">Desarrolladora Full Stack</span>
           </p>
           <p className="presentacion__texto">{perfil.presentacion}</p>
           <div className="acciones">
@@ -170,10 +170,7 @@ function Formacion() {
           {formacion.map((estudio) => (
             <li key={estudio.titulo} className="estudio">
               <p className="estudio__institucion">{estudio.institucion}</p>
-              <h3 className="estudio__titulo">
-                {estudio.titulo}
-                {estudio.estado && <span className="insignia">{estudio.estado}</span>}
-              </h3>
+              <h3 className="estudio__titulo">{estudio.titulo}</h3>
               <p className="estudio__texto">{estudio.texto}</p>
             </li>
           ))}
