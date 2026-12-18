@@ -1,4 +1,4 @@
-# Portafolio · Sofía De León
+# Portfolio · Sofía De León
 
 Sitio personal con mis proyectos, mi forma de trabajar con IA, habilidades y formación.
 Hecho con **Next.js (App Router)** y exportado como sitio estático.

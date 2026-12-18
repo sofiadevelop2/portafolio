@@ -14,7 +14,7 @@ export default function Encabezado() {
       <div className="contenedor encabezado__fila">
         <Link href="/" className="marca">
           <span className="marca__firma">Sofía</span>
-          <span className="marca__nombre">De León · portafolio</span>
+          <span className="marca__nombre">De León · portfolio</span>
         </Link>
         <nav aria-label="Secciones">
           <ul className="menu">

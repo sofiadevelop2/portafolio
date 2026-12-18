@@ -1,4 +1,4 @@
-// Datos personales del portafolio.
+// Datos personales del portfolio.
 // Para mostrar el mail o el LinkedIn, completá el valor; si queda en null,
 // ese enlace no aparece en la página.
 export const perfil = {
